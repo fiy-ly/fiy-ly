@@ -1,53 +1,86 @@
-<img src="banner.svg" alt="Wafiy, cybersecurity student. Networking, wireless security, Python." width="100%">
+<p align="center"><img src="banner.png" alt="Dithered black and white art of a key reaching toward a padlock" width="100%"></p>
 
-## Hi there 👋, I'm Wafiy
+<h1 align="center">Hi 👋, I'm Wafiy</h1>
 
-I'm a cybersecurity diploma student at the German-Malaysian Institute (GMI) in Malaysia.
+<h3 align="center">Cybersecurity Student</h3>
 
-- 🌱 **Currently learning:** wireless security, networking, Linux and Wireshark
-- 🔭 **Working on:** turning an old Android phone into a security practice lab
-- 🤝 **Open to:** CTF teams, hackathons, and an internship from January to July 2028
-- 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/muhammad-wafiy-217a97348/)
-- 🥊 **Fun fact:** I train boxing and Muay Thai
+<p align="center"><img src="typing.svg" alt="Learning by doing. CTFs, networks and wireless. Next: red teaming and SOC."></p>
 
-## 🛠️ Tech stack
+<p align="center">Diploma in Cybersecurity Technology at the German-Malaysian Institute (GMI), Malaysia.</p>
 
-**Security and networking**
+<h2 align="center">🚀 About Me</h2>
 
-![Linux](https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=3ddc84)
-![Wireshark basics](https://img.shields.io/badge/Wireshark_basics-161b22?style=for-the-badge&logo=wireshark&logoColor=3ddc84)
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-161b22?style=for-the-badge&logo=cisco&logoColor=3ddc84)
+<img src="router.png" alt="Dithered art of a Wi-Fi router sending a signal" width="42%" align="right">
 
-**Programming and tools**
+I'm **Wafiy**, a cybersecurity student who learns by doing.
 
-![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=3ddc84)
-![C++](https://img.shields.io/badge/C++-161b22?style=for-the-badge&logo=cplusplus&logoColor=3ddc84)
-![Java](https://img.shields.io/badge/Java-161b22?style=for-the-badge&logo=openjdk&logoColor=3ddc84)
-![HTML5](https://img.shields.io/badge/HTML5-161b22?style=for-the-badge&logo=html5&logoColor=3ddc84)
-![MySQL](https://img.shields.io/badge/MySQL-161b22?style=for-the-badge&logo=mysql&logoColor=3ddc84)
-![Git](https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=3ddc84)
+I entered my first hackathon in 2026 and finished as a **Grand Finalist**. My first CTF was a **6-week league that I played solo**.
 
-## 📌 Projects
+I'm most at home in **networking**: Cisco Packet Tracer, IPv4 and IPv6, and switching. I write **Python, C++ and Java**.
+
+Right now I'm turning an old Android phone into a **security practice lab**. Next, I want to grow into **red teaming and SOC work**.
+
+Open to CTF teams, hackathons and an **internship from January to July 2028**.
+
+<br clear="both">
+
+<h2 align="center">🤝 Connect</h2>
+
+<p align="center">
+<a href="https://www.linkedin.com/in/muhammad-wafiy-217a97348/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"></a>
+<a href="https://github.com/fiy-ly"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"></a>
+</p>
+
+<h2 align="center">💻 Tech Stack</h2>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=py,cpp,java,html,mysql,linux,git,github" alt="Python, C++, Java, HTML, MySQL, Linux, Git, GitHub"></p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-161b22?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Packet Tracer">
+<img src="https://img.shields.io/badge/Wireshark_basics-161b22?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark basics">
+<img src="https://img.shields.io/badge/TryHackMe-161b22?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe">
+</p>
+
+<h2 align="center">🏆 Competitions</h2>
+
+<div align="center">
+
+| Event | Result |
+| --- | --- |
+| **Agentic AI Cybersecurity Hackathon 2026** (UTAR) | Grand Finalist, Team Ouroboros. Adaptive pentest system that keeps up with new vulnerabilities |
+| **NADI x Cybersecurity CTF 2026**, preliminary round | 22nd of 106 teams, team wifislow |
+| **OWASP Malaysia CTF league 2026** | Solo, 6 weeks. Web, forensics, crypto and reverse engineering |
+| **Conf Muslim '26 Hackathon** | Built TazHunt with team 6ix7even |
+
+</div>
+
+<h2 align="center">📌 Projects</h2>
+
+<div align="center">
 
 | Project | What it does | Security side |
 | --- | --- | --- |
-| [**TazHunt**](https://github.com/dev-aqil/tazhunt) | Helps students in Malaysia find nearby ceramah. Built by team 6ix7even for the Conf Muslim '26 Hackathon. | I worked on blurring QR codes and bank details on posters in the browser, before upload |
-| [**Aida Florist**](https://github.com/fiy-ly/aida-florist-website) | Flower shop website with a 3D gift builder and WhatsApp ordering. In development. | Hashed passwords, signed session cookies, login lockout, and little customer data kept |
+| [**TazHunt**](https://github.com/dev-aqil/tazhunt) | Helps students in Malaysia find nearby ceramah | My part included blurring QR codes and bank details before a poster is uploaded |
+| [**Aida Florist**](https://github.com/fiy-ly/aida-florist-website) | Flower shop website with a 3D gift builder, in development | Hashed passwords, signed session cookies and login lockout |
 
-I plan, make the decisions and test, and use Claude Code as an AI coding assistant.
+Built with Claude Code as an AI coding assistant.
 
-## 🏆 Competitions and certificates
+</div>
 
-| 2026 | |
+<h2 align="center">📜 Certificates</h2>
+
+<div align="center">
+
+| Security | Networking and IT |
 | --- | --- |
-| **UTAR AI Cybersecurity Hackathon** | Finalist |
-| **NADI CTF** | Participant |
-| **Conf Muslim '26 Hackathon** | Team 6ix7even |
-| **Liga CTF**, OWASP Kuala Lumpur | Certificate |
-| **Wireless Penetration Tester**, 0Day | Certificate |
-| **CCNA Switching, Routing and Wireless** | Course completion |
-| **Vibe Coding 101**, Sunway University | Certificate |
+| Red Teaming Level 1, 0day Academy | CCNA: Switching, Routing, and Wireless Essentials |
+| Bug Bounty Hunting, 0day Academy | CCNA: Introduction to Networks |
+| Wireless Penetration, 0day Academy | IT Essentials, Cisco |
 
----
+</div>
 
-*I only test systems I own or have permission to test.*
+<h2 align="center">📊 GitHub Stats</h2>
+
+<p align="center"><img src="https://streak-stats.demolab.com/?user=fiy-ly&background=0D1117&border=30363D&stroke=30363D&ring=F0F6FC&fire=F0F6FC&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=F0F6FC&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"></p>
+
+<p align="center"><i>I only test systems I own or have permission to test.</i></p>
