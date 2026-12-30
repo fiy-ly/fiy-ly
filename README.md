@@ -63,7 +63,7 @@ Open to CTF teams, hackathons and an **internship from January to July 2028**.
 | [**TazHunt**](https://github.com/dev-aqil/tazhunt) | Helps students in Malaysia find nearby ceramah | My part included blurring QR codes and bank details before a poster is uploaded |
 | [**Aida Florist**](https://github.com/fiy-ly/aida-florist-website) | Flower shop website with a 3D gift builder, in development | Hashed passwords, signed session cookies and login lockout |
 
-Built with Claude Code as an AI coding assistant.
+Built with AI tools as a coding assistant.
 
 </div>
 
