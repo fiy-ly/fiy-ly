@@ -4,7 +4,7 @@
 
 <h3 align="center">Cybersecurity Student</h3>
 
-<p align="center"><img src="typing.svg" alt="Learning by doing. CTFs, networks and wireless. Next: red teaming and SOC."></p>
+<p align="center"><img src="typing.svg" alt=" CTFs, networks and wireless. Next: red teaming and SOC."></p>
 
 <p align="center">Diploma in Cybersecurity Technology at the German-Malaysian Institute (GMI), Malaysia.</p>
 
