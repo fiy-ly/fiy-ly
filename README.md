@@ -1,18 +1,14 @@
-<p align="center"><img src="banner.png" alt="Dithered black and white art of a key reaching toward a padlock" width="100%"></p>
+<p align="center"><img src="wafiy-banner.gif" alt="Animated figure of a man made of blue code characters. Muhammad Wafiy, Cybersecurity Student. I love to explore." width="100%"></p>
 
 <h1 align="center">Hi 👋, I'm Wafiy</h1>
 
 <h3 align="center">Cybersecurity Student</h3>
 
-<p align="center"><img src="typing.svg" alt=" CTFs, networks and wireless. Next: red teaming and SOC."></p>
-
-<p align="center">Diploma in Cybersecurity Technology at the German-Malaysian Institute (GMI), Malaysia.</p>
-
 <h2 align="center">🚀 About Me</h2>
 
 <img src="router.png" alt="Dithered art of a Wi-Fi router sending a signal" width="42%" align="right">
 
-I'm **Wafiy**, a cybersecurity student who learns by doing.
+I'm **Wafiy**, a cybersecurity student who loves to explore.
 
 I entered my first hackathon in 2026 and finished as a **Grand Finalist**. My first CTF was a **6-week league that I played solo**.
 
