@@ -8,7 +8,7 @@
 
 <img src="router.png" alt="Dithered art of a Wi-Fi router sending a signal" width="42%" align="right">
 
-I'm **Wafiy**, a cybersecurity student who loves to explore.
+I'm **Wafiy**, a cybersecurity student.
 
 I entered my first hackathon in 2026 and finished as a **Grand Finalist**. My first CTF was a **6-week league that I played solo**.
 
