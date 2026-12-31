@@ -1,4 +1,4 @@
-<p align="center"><img src="wafiy-banner.gif" alt="Animated figure of a man made of blue code characters. Muhammad Wafiy, Cybersecurity Student. I love to explore." width="100%"></p>
+<p align="center"><img src="wafiy-banner.gif" alt="Animated figure of a man made of blue code characters. Muhammad Wafiy, Cybersecurity Student." width="100%"></p>
 
 <h1 align="center">Hi 👋, I'm Wafiy</h1>
 
