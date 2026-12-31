@@ -8,15 +8,13 @@
 
 <img src="hooded.gif" alt="Hooded man made of code characters" width="42%" align="right">
 
-I'm **Wafiy**, a cybersecurity student.
+I'm **Wafiy**, a **cybersecurity student** who loves to build things, break them (ethically) and figure out how they work.
 
-I entered my first hackathon in 2026 and finished as a **Grand Finalist**. My first CTF was a **6-week league that I played solo**.
+I'm passionate about **learning by doing**. Whether it's networking, coding or security projects, I'd rather turn an idea into something real than only learn the theory.
 
-I'm most at home in **networking**: Cisco Packet Tracer, IPv4 and IPv6, and switching. I write **Python, C++ and Java**.
+Right now I'm exploring **vibe coding**: building with AI and turning random ideas into working apps. I build, make mistakes and keep improving.
 
-Right now I'm turning an old Android phone into a **security practice lab**. Next, I want to grow into **red teaming and SOC work**.
-
-Open to CTF teams, hackathons and an **internship from January to July 2028**.
+**Open to CTFs, hackathons, collaboration** and opportunities to learn and grow in cybersecurity.
 
 <br clear="both">
 
