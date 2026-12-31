@@ -6,7 +6,7 @@
 
 <h2 align="center">About Me</h2>
 
-<img src="code-man.gif" alt="Hooded man made of code characters on a dark panel" width="42%" align="right">
+<img src="hooded.gif" alt="Hooded man made of code characters" width="42%" align="right">
 
 I'm **Wafiy**, a cybersecurity student.
 
