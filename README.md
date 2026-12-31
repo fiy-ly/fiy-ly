@@ -1,10 +1,10 @@
-<p align="center"><img src="wafiy-banner.gif" alt="Animated figure of a man made of blue code characters. Muhammad Wafiy, Cybersecurity Student." width="100%"></p>
+<p align="center"><img src="wafiy-banner.gif" alt="Pixel art of a man lying back with a laptop while code appears. Muhammad Wafiy, Cybersecurity Student." width="100%"></p>
 
-<h1 align="center">Hi 👋, I'm Wafiy</h1>
+<h1 align="center">Hi, I'm Wafiy</h1>
 
 <h3 align="center">Cybersecurity Student</h3>
 
-<h2 align="center">🚀 About Me</h2>
+<h2 align="center">About Me</h2>
 
 <img src="router.png" alt="Dithered art of a Wi-Fi router sending a signal" width="42%" align="right">
 
@@ -20,24 +20,33 @@ Open to CTF teams, hackathons and an **internship from January to July 2028**.
 
 <br clear="both">
 
-<h2 align="center">🤝 Connect</h2>
+<h2 align="center">Connect</h2>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/muhammad-wafiy-217a97348/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"></a>
-<a href="https://github.com/fiy-ly"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/muhammad-wafiy-217a97348/"><img src="https://img.shields.io/badge/LinkedIn-c4c4c4?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://github.com/fiy-ly"><img src="https://img.shields.io/badge/GitHub-c4c4c4?style=for-the-badge" alt="GitHub"></a>
 </p>
 
-<h2 align="center">💻 Tech Stack</h2>
-
-<p align="center"><img src="https://skillicons.dev/icons?i=py,cpp,java,html,mysql,linux,git,github" alt="Python, C++, Java, HTML, MySQL, Linux, Git, GitHub"></p>
+<h2 align="center">Tech Stack</h2>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-161b22?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Packet Tracer">
-<img src="https://img.shields.io/badge/Wireshark_basics-161b22?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark basics">
-<img src="https://img.shields.io/badge/TryHackMe-161b22?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe">
+<img src="https://img.shields.io/badge/Python-c4c4c4?style=for-the-badge" alt="Python">
+<img src="https://img.shields.io/badge/C%2B%2B-c4c4c4?style=for-the-badge" alt="C++">
+<img src="https://img.shields.io/badge/Java-c4c4c4?style=for-the-badge" alt="Java">
+<img src="https://img.shields.io/badge/HTML-c4c4c4?style=for-the-badge" alt="HTML">
+<img src="https://img.shields.io/badge/MySQL-c4c4c4?style=for-the-badge" alt="MySQL">
+<img src="https://img.shields.io/badge/Linux-c4c4c4?style=for-the-badge" alt="Linux">
+<img src="https://img.shields.io/badge/Git-c4c4c4?style=for-the-badge" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-c4c4c4?style=for-the-badge" alt="GitHub">
 </p>
 
-<h2 align="center">🏆 Competitions</h2>
+<p align="center">
+<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-c4c4c4?style=for-the-badge" alt="Cisco Packet Tracer">
+<img src="https://img.shields.io/badge/Wireshark_basics-c4c4c4?style=for-the-badge" alt="Wireshark basics">
+<img src="https://img.shields.io/badge/TryHackMe-c4c4c4?style=for-the-badge" alt="TryHackMe">
+</p>
+
+<h2 align="center">Competitions</h2>
 
 <div align="center">
 
@@ -50,7 +59,7 @@ Open to CTF teams, hackathons and an **internship from January to July 2028**.
 
 </div>
 
-<h2 align="center">📌 Projects</h2>
+<h2 align="center">Projects</h2>
 
 <div align="center">
 
@@ -63,7 +72,7 @@ Built with AI tools as a coding assistant.
 
 </div>
 
-<h2 align="center">📜 Certificates</h2>
+<h2 align="center">Certificates</h2>
 
 <div align="center">
 
@@ -75,8 +84,8 @@ Built with AI tools as a coding assistant.
 
 </div>
 
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center">GitHub Stats</h2>
 
-<p align="center"><img src="https://streak-stats.demolab.com/?user=fiy-ly&background=0D1117&border=30363D&stroke=30363D&ring=F0F6FC&fire=F0F6FC&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=F0F6FC&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"></p>
+<p align="center"><img src="https://streak-stats.demolab.com/?user=fiy-ly&background=C4C4C4&border=484848&stroke=808080&ring=1A1A1A&fire=1A1A1A&currStreakNum=1A1A1A&sideNums=1A1A1A&currStreakLabel=1A1A1A&sideLabels=323232&dates=484848" alt="GitHub contribution streak"></p>
 
 <p align="center"><i>I only test systems I own or have permission to test.</i></p>
